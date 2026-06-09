@@ -1,0 +1,16 @@
+---
+# tasks file for my_role
+
+- name: Print hello message 
+  debug: 
+    msg: "Hello world!"
+
+- name: Copy template file 
+  template: 
+    src: template.j2
+    dest: ~/ansible_template
+  notify: hello world
+
+- name: Make sure given color is in form of blue
+  assert:
+    that: my_color_choice is local.my_collection.blue    

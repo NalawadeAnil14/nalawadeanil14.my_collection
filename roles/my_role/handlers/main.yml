@@ -1,0 +1,6 @@
+---
+# handlers file for my_role
+
+- name: hello world
+  debug: 
+    msg: "Hello world from handler" 

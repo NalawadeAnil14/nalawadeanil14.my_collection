@@ -1,0 +1,19 @@
+---
+- name: Display  hello message 
+  hosts: localhost
+  connection: local
+
+  tasks:
+    - name: Run my role
+      include_role:
+        name: my_role  
+
+    - name: Rename file 
+      local.my_collection.filerename:
+        path: /home/ubuntu/vprofile/local/my_collection/file1
+        rename: file2         
+
+    - name: Store your data inside file
+      local.my_collection.store_data: 
+        name: "Anil"  
+        age: 29 

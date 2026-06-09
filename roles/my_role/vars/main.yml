@@ -1,0 +1,4 @@
+---
+# vars file for my_role
+name: Anil
+my_color_choice: "blue"  

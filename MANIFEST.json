@@ -1,0 +1,30 @@
+{
+ "collection_info": {
+  "namespace": "nalawadeanil14",
+  "name": "my_collection",
+  "version": "1.0.4",
+  "authors": [
+   "your name <example@domain.com>"
+  ],
+  "readme": "README.md",
+  "tags": [],
+  "description": "This is collection created ofr learning purpose containing ansible custom module and plugins",
+  "license": [
+   "GPL-2.0-or-later"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "http://example.com/repository",
+  "documentation": "http://docs.example.com",
+  "homepage": "http://example.com",
+  "issues": "http://example.com/issue/tracker"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "8e5f02796e9e9d3ee35f8432cee84cfba7c7d2b0fd44090a253fcb648a460459",
+  "format": 1
+ },
+ "format": 1
+}

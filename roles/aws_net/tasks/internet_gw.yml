@@ -1,0 +1,9 @@
+- name: create IGW
+  ec2_vpc_igw:
+   vpc_id: "{{ vpc_out.vpc.id }}"
+   region: "{{ region }}"
+   state: "present"
+   tags:
+     Name: "ansible-igw"
+  register: igw_out
+
